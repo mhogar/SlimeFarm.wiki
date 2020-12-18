@@ -20,6 +20,7 @@ The side panel can be toggled by clicking on the left side with the arrow icon. 
 
 ## Configuration
 _Note_: this information can also be viewed in app by pressing the help button next to the parameter.
+- **Setting** - Changes the floor tiles used. The change is purely aesthetic.
 - **Tiles X** - The number of tiles in the width of the environment. Range from 10 to 50. Each tile is 64x64 pixels in size.
 - **Tiles Y** - The number of tiles in the height of the environment. Range from 10 to 50. Each tile is 64x64 pixels in size.
 - **Population Size** - The number of slimes in the population. Range from 3 to 100.
