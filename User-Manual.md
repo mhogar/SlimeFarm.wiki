@@ -1,7 +1,22 @@
 ## Overview
 Slime Farm is an evolution simulator. The simulation consists of a series of iterations where slime-like creatures forage for food. It uses a genetic algorithm to gradually change the population’s genes over several generations to eventually approach the optimal values that maximize foraging efficiency.
 
+Each iteration, the slimes and food will be randomly placed in the environment. Slimes will randomly wander around the environment until a food pellet enters its vision circle. Once this occurs, it will pathfind to it and collect it. A slime's speed and radius of its vision circle are controlled by genes, which are used in the genetic algorithm.
+
 For each simulation, a new CSV file to output statistics to is created. The configuration for the simulation is recorded, along with the average, minimum, and maximum values for each gene calculated during each iteration.
+
+## GUI and Controls
+
+The GUI renders the slimes foraging each iteration. A slime is coloured based on its speed value
+using a colour ramp from red to purple. The slime’s vision circle is also rendered to make it clear what
+exactly the slime can see. This circle is coloured similarly to the slime, but using the vision radius value
+instead of the speed value.
+
+A camera can be used to navigate the environment. Scrolling with the mouse wheel zooms in and out, and clicking with the mouse wheel and dragging can be used to pan around the environment.
+
+Pressing the plus key will double the game speed, and pressing the minus key will half the game speed. The slowest speed is 1x and the fastest speed is 16x. Pressing the ”P” key at any time will pause the simulation until it is pressed again or the speed is adjusted.
+
+The side panel can be toggled by clicking on the left side with the arrow icon. This panel includes UI components for adjusting the configuration. At the bottom of the panel is a button to start a new simulation using the configuration. When the simulation is running, the menu can still be opened, but all of the components will be made uneditable. The start simulation button will be turned into an end simulation button and can be used to manually end the simulation at any time.
 
 ## Configuration
 _Note_: this information can also be viewed in app by pressing the help button next to the parameter.
