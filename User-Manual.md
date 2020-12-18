@@ -12,7 +12,7 @@ using a colour ramp from red to purple. The slime’s vision circle is also rend
 exactly the slime can see. This circle is coloured similarly to the slime, but using the vision radius value
 instead of the speed value.
 
-A camera can be used to navigate the environment. Scrolling with the mouse wheel zooms in and out, and control left click and dragging can be used to pan around the environment.
+A camera can be used to navigate the environment. Scrolling with the mouse wheel zooms in and out, and shift left click and dragging can be used to pan around the environment.
 
 Pressing the plus key will double the game speed, and pressing the minus key will half the game speed. The slowest speed is 1x and the fastest speed is 16x. Pressing the ”P” key at any time will pause the simulation until it is pressed again or the speed is adjusted.
 
