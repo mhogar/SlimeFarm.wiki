@@ -1,3 +1,8 @@
+## Overview
+Slime Farm is an evolution simulator. The simulation consists of a series of iterations where slime-like creatures forage for food. It uses a genetic algorithm to gradually change the population’s genes over several generations to eventually approach the optimal values that maximize foraging efficiency.
+
+For each simulation, a new CSV file to output statistics to is created. The configuration for the simulation is recorded, along with the average, minimum, and maximum values for each gene calculated during each iteration.
+
 ## Configuration
 _Note_: this information can also be viewed in app by pressing the help button next to the parameter.
 - **Tiles X** - The number of tiles in the width of the environment. Range from 10 to 50. Each tile is 64x64 pixels in size.
